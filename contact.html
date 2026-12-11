@@ -149,9 +149,9 @@
                     <i data-lucide="moon" class="w-4 h-4"></i>
                 </button>
 
-                <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+                <a target="_blank" rel="noopener" href="https://github.com/jawadiftikhar-dev/vyro-design-studio"
                     class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
-                    Download Theme
+                    Download Template
                 </a>
             </div>
 
@@ -187,9 +187,9 @@
                     <span class="text-xs font-mono uppercase tracking-widest">Toggle Design Theme</span>
                 </button>
             </div>
-            <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+            <a target="_blank" rel="noopener" href="https://github.com/jawadiftikhar-dev/vyro-design-studio"
                 class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
-                Download Theme
+                Download Template
             </a>
         </div>
     </header>
@@ -343,6 +343,126 @@
                 </div>
             </div>
         </section>
+
+    <!-- INTERACTIVE BRIEF PLANNER -->
+
+    <section id="brief-planner" class="py-24 md:py-32 bg-agency-bg border-b border-agency-border reveal-on-scroll"
+        aria-labelledby="planner-heading">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span
+                    class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-3 font-mono font-bold">Scope
+                    Architect</span>
+                <h2 id="planner-heading" class="font-serif text-3xl md:text-4xl font-bold text-agency-dark mb-4">
+                    Brief Planner
+                </h2>
+                <p class="text-agency-slate font-light text-sm">
+                    Select options across each vector below to construct your custom
+                    strategic project parameters.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Left Side: Interactive Vectors -->
+
+                <div class="lg:col-span-8 space-y-8">
+                    <!-- Vector 1: Sector -->
+
+                    <div>
+                        <span
+                            class="block text-xs uppercase font-mono tracking-widest text-agency-dark font-semibold mb-4">Vector
+                            01: Industry Sector</span>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="planner-sector-group">
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none active-planner-val"
+                                data-vector="sector" data-val="luxury">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Luxury Retail</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="sector" data-val="realestate">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Real Estate</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="sector" data-val="art">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Fine Art</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="sector" data-val="technology">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Tech & Web3</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Vector 2: Primary Goal -->
+
+                    <div>
+                        <span
+                            class="block text-xs uppercase font-mono tracking-widest text-agency-dark font-semibold mb-4">Vector
+                            02: Strategic Intent</span>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="planner-goal-group">
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none active-planner-val"
+                                data-vector="goal" data-val="conversion">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Conversion ROI</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="goal" data-val="spatial">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Immersive 3D</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="goal" data-val="rebrand">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Rebranding</span>
+                            </button>
+                            <button
+                                class="planner-btn p-4 border border-agency-border bg-agency-card text-left hover:border-agency-accent focus:outline-none transition-colors rounded-none"
+                                data-vector="goal" data-val="portal">
+                                <span class="block font-serif text-sm font-bold text-agency-dark">Custom Portal</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Proposal Preview -->
+
+                <div class="lg:col-span-4 bg-agency-card border border-agency-border p-6 relative">
+                    <span
+                        class="text-[9px] font-mono tracking-widest text-agency-slate block mb-4">PREVIEW_PROPOSAL_SPEC</span>
+                    <div class="space-y-4 text-sm text-agency-dark" id="proposal-preview">
+                        <div>
+                            <span class="text-[10px] text-agency-slate uppercase font-mono">SELECTED SECTOR</span>
+                            <div class="font-serif font-bold text-lg text-agency-accent" id="preview-sector">
+                                Luxury Retail
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-agency-slate uppercase font-mono">PRIMARY STRATEGY</span>
+                            <div class="font-serif font-bold text-lg text-agency-accent" id="preview-goal">
+                                Conversion ROI
+                            </div>
+                        </div>
+                        <div class="border-t border-agency-border pt-4">
+                            <span class="text-[10px] text-agency-slate uppercase font-mono">AUDITED CAPABILITY
+                                SPEC</span>
+                            <p class="text-xs text-agency-slate font-light leading-relaxed mt-2" id="preview-spec-desc">
+                                Deploying pre-rendered landing interfaces optimized for
+                                conversion yields, maintaining highly balanced layouts.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#contact"
+                        class="w-full mt-6 block py-3 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] transition-colors text-center font-semibold text-xs uppercase tracking-widest rounded-none font-mono">
+                        Adopt This Brief
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
         <!-- OFFICES -->
         <section class="py-24 md:py-32 px-6 md:px-12 bg-agency-card border-y border-agency-border reveal-on-scroll"
@@ -561,9 +681,9 @@
                     <ul class="space-y-3 text-sm text-neutral-400 font-light">
                         <li><a href="index.html#calculator" class="hover:text-white transition-colors">Cost Estimator
                                 Tool</a></li>
-                        <li><a href="index.html#blueprints-catalog" class="hover:text-white transition-colors">System
+                        <li><a href="services.html#blueprints-catalog" class="hover:text-white transition-colors">System
                                 Schemas</a></li>
-                        <li><a href="index.html#faq" class="hover:text-white transition-colors">Frequent FAQ</a></li>
+                        <li><a href="services.html#faq" class="hover:text-white transition-colors">Frequent FAQ</a></li>
                     </ul>
                 </div>
 
@@ -584,11 +704,7 @@
             <div
                 class="pt-8 flex flex-col md:flex-row md:justify-between md:items-center gap-6 text-xs text-neutral-500 font-mono">
                 <div>
-                    &copy; <span id="year-target">2026</span> <a
-                        href="https://www.jawadiftikhar.com/projects/vyro-theme" target="_blank" rel="noopener"
-                        style="color: white">Vyro</a> Creative Architecture by <a href="https://www.jawadiftikhar.com"
-                        target="_blank" rel="noopener" style="color: white">Jawad Iftikhar</a> All system structures
-                    reserved globally.
+                    &copy; <span id="year-target">2026</span> VYRO Studio &middot; Built by <a href="https://www.jawadiftikhar.com" target="_blank" rel="noopener" class="text-white hover:text-agency-accent transition-colors">Jawad Iftikhar</a> &middot; <a href="https://github.com/jawadiftikhar-dev/vyro-design-studio" target="_blank" rel="noopener" class="text-white hover:text-agency-accent transition-colors">Download this free template</a> &middot; All rights reserved.
                 </div>
                 <div class="flex gap-4">
                     <span>Performance Rating Score: 9.9/10</span>

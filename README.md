@@ -1,60 +1,69 @@
-# VYRO Design Studio
+# VYRO Studio - Free Open-Source Design Studio Website Template
 
-A multipage marketing site for VYRO, a fictional digital engineering and design studio.
-Built as static HTML, CSS and vanilla JavaScript with Tailwind (Play CDN). No framework,
-no build step, no bundler.
+A free, open-source, multipage website template for creative studios, agencies and freelancers.
+Static HTML5 + Tailwind CSS + vanilla JavaScript: no framework, no build step, no bundler.
+Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub Pages.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-jawadiftikhar--dev.github.io-C5A880)](https://jawadiftikhar-dev.github.io/vyro-design-studio/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-121212)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-121212)](https://jawadiftikhar-dev.github.io/vyro-design-studio/)
+
+- **Live demo:** https://jawadiftikhar-dev.github.io/vyro-design-studio/
+- **Source code:** https://github.com/jawadiftikhar-dev/vyro-design-studio
+- **Author:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
+
+## What is inside
+
+| Feature | Detail |
+| --- | --- |
+| 12 pages | Landing, Studio, Services, Work, Journal index, Journal article, Careers, Contact, Privacy, Terms, Accessibility, 404 |
+| Design system | Champagne gold accents, Playfair Display + Plus Jakarta Sans, border-led editorial layout |
+| Interactive modules | Blueprint lab, 3D prism, acoustics lab, diagnostics terminal, cost calculator, testimonial exhibit, filters, search, drawers, dialogs |
+| Responsive | Fluid at 360, 390, 768, 1024, 1280, 1440 and 1920px; no horizontal overflow |
+| Accessibility | Skip links, landmarks, keyboard-operable widgets, focus management, AA contrast tokens, reduced-motion support |
+| SEO | Unique titles/descriptions, Open Graph + Twitter meta, JSON-LD structured data, `robots.txt`, `sitemap.xml` |
+| Performance | Self-hosted variable fonts, deferred icons, paused background timers, IntersectionObserver reveals |
+| Theme | Light "alabaster" and dark "obsidian" modes, persisted between pages |
 
 ## Pages
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Landing page: manifesto, interactive labs, services, portfolio, estimator, pricing, FAQ, careers preview, journal preview, contact |
-| `studio.html` | About the studio: philosophy, stats, founders, process, global studios |
-| `services.html` | Four capability practices, engagement tiers, FAQ |
+| `index.html` | Landing page: hero, manifesto teaser, selected archives, signature labs, showreel, testimonials, cost calculator, terminal, newsletter, contact CTA |
+| `studio.html` | About the studio: philosophy, stats, founders, process, pillars, typography spec, global studios |
+| `services.html` | Four capability practices, tech stack, telemetry, schemas, client portal, engagement tiers, retainer, FAQ |
 | `work.html` | Portfolio archive with category filters and a case-study drawer |
 | `blog-archive.html` | Journal index with category filters and text search |
 | `blog.html` | Journal article template |
 | `careers.html` | Culture, open roles and the application dialog |
-| `contact.html` | Brief form, direct channels, offices, quick answers |
-| `privacy.html` | Privacy policy |
-| `terms.html` | Terms of engagement |
-| `accessibility.html` | Accessibility statement |
+| `contact.html` | Brief form, direct channels, offices, brief planner, quick answers |
+| `privacy.html` / `terms.html` / `accessibility.html` | Governance documents |
 | `404.html` | Not-found page |
 
-## Structure
+## Project structure
 
 ```
-assets/      WebP imagery, the showreel video and the local SVG favicon
+assets/            WebP imagery, showreel video, SVG favicon
+assets/fonts/      Self-hosted variable fonts (SIL OFL)
+assets/open/       Freely licensed photography
 scripts/
-  config.js       Tailwind theme mapping to CSS variables
-  core.js         Shared data catalogs + module registry
-  modules.js      All interactive modules (registered per page element)
-  filters.js      Journal filter/search (archive page only)
-  integrations.js Article page extras (code copy, payload telemetry)
+  config.js        Tailwind theme mapped to CSS variables
+  core.js          Shared data catalogs + module registry
+  modules.js       Interactive modules (each no-ops when its markup is absent)
+  filters.js       Journal filter/search
+  integrations.js  Article extras (code copy, payload telemetry)
 styles/
-  design-system.css  Theme tokens, shared primitives, a11y defaults
+  design-system.css  Theme tokens, primitives, accessibility defaults
+  fonts.css          Local @font-face declarations
   main.css           CSS 3D cube geometry
-tools/
-  audit.js        Structural QA: duplicate ids, dead links/anchors, heading and landmark checks
+tools/audit.js     Structural QA (duplicate ids, dead links, landmarks)
+sitemap.xml        All indexable pages
+robots.txt         Crawl rules + sitemap reference
 ```
 
-### How the scripts fit together
+## Run locally
 
-`core.js` exposes shared data through `window.__VYRO`, then `modules.js` registers each
-interaction in a `ModuleRegistry`. Every module starts by querying its own DOM elements
-and returns early when they are absent, so the same scripts can be loaded on every page.
-
-### Structural audit
-
-Run the quick QA script after editing pages:
-
-```sh
-node tools/audit.js .
-```
-
-## Running locally
-
-Open `index.html` directly, or serve the folder with any static server, for example:
+Open `index.html` directly, or serve the folder:
 
 ```sh
 npx serve .
@@ -62,10 +71,37 @@ npx serve .
 python -m http.server
 ```
 
-## Conventions
+## Quality checks
 
-- Brand tokens live in `design-system.css` (`--bg-color`, `--accent`, `--accent-ink`, ...).
-- Small champagne text uses `--accent-ink` for AA contrast on light surfaces.
-- Every page includes a skip link, one `<main>` landmark and a shared header/footer.
-- Interactive widgets must be keyboard operable; `prefers-reduced-motion` is honored.
-- External links use `rel="noopener"`.
+```sh
+node tools/audit.js .
+```
+
+Checks duplicate ids, dead internal links and anchors, missing landmarks, heading counts and meta basics on every page.
+
+## Customize
+
+- Colors and type live in `styles/design-system.css` (`--bg-color`, `--accent`, `--accent-ink`, ...) and `scripts/config.js`.
+- Content is plain HTML - edit each page directly.
+- Replace the imagery in `assets/` with your own brand assets.
+- Update `sitemap.xml` and the `robots.txt` sitemap URL when you deploy to your own domain.
+
+## Deploy
+
+The site is static, so GitHub Pages works out of the box: push to `main`, then
+**Settings -> Pages -> Deploy from a branch -> main / (root)**. No build step required.
+
+## Want a fully customized website?
+
+This template is a starting point. If you want it tailored to your brand - or a completely
+custom website with premium design and full integrations - hire the developer:
+
+- **Contact:** [jawadiftikhar.com#contact](https://www.jawadiftikhar.com#contact)
+- **Email:** [hello@jawadiftikhar.com](mailto:hello@jawadiftikhar.com)
+- **WhatsApp:** [+92 307 6987496](https://wa.me/923076987496)
+- **All projects:** [jawadiftikhar.com/projects](https://www.jawadiftikhar.com/projects)
+
+## License & credits
+
+Code licensed under the [MIT License](LICENSE). Fonts, photography and icon credits are
+documented in [CREDITS.md](CREDITS.md).
