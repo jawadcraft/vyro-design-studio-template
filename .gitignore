@@ -1,0 +1,11 @@
+# Dependencies (none required, but keep future installs out)
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tooling artifacts
+.playwright-mcp/
+*.log

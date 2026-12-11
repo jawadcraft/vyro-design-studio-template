@@ -1,0 +1,4 @@
+# VYRO Studio
+# Crawl everything; this is a public marketing site.
+User-agent: *
+Allow: /

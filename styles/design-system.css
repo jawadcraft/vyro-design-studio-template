@@ -1,0 +1,188 @@
+/* ==========================================================================
+   VYRO DESIGN SYSTEM
+   Theme tokens, shared primitives and accessibility defaults.
+   Loaded on every page before page-specific styles.
+   ========================================================================== */
+
+/* ---------- Theme tokens ---------- */
+:root {
+    /* Core surfaces (light "alabaster" mode) */
+    --bg-color: #faf9f6;
+    --text-color: #121212;
+    --border-color: #eae5dc;
+    --card-color: #ffffff;
+    --slate-color: #555555;
+
+    /* Champagne brand accents */
+    --accent: #c5a880;
+    --accent-dark: #a3855e;
+    --accent-light: rgba(197, 168, 128, 0.12);
+
+    /* AA-safe accent reserved for small text on the light surface */
+    --accent-ink: #8a6a43;
+}
+
+.theme-dark {
+    --bg-color: #0e0e0e;
+    --text-color: #faf9f6;
+    --border-color: #1f1f1f;
+    --card-color: #151515;
+    --slate-color: #a3a3a3;
+    --accent-ink: #d8c29c;
+}
+
+/* ---------- Small accent text keeps WCAG AA contrast ----------
+   Champagne (#C5A880) is only ~2:1 on the sand surface, so text
+   uses a deeper bronze in light mode and a pale champagne in dark
+   mode. Always-dark surfaces keep the original brand gold. */
+html:not(.theme-dark) .text-agency-accent,
+html.theme-dark .text-agency-accent {
+    color: var(--accent-ink);
+}
+
+html:not(.theme-dark) footer .text-agency-accent,
+html:not(.theme-dark) .bg-agency-dark .text-agency-accent,
+html:not(.theme-dark) .bg-\[\#121212\] .text-agency-accent {
+    color: var(--accent);
+}
+
+/* ---------- Global element defaults ---------- */
+html {
+    /* Anchors land below the fixed header */
+    scroll-padding-top: 6rem;
+}
+
+body {
+    transition:
+        background-color 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        color 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+main:focus {
+    outline: none;
+}
+
+/* ---------- Focus visibility ----------
+   Many components opt out of the default ring with Tailwind's
+   focus:outline-none. This restores a keyboard-only indicator. */
+:focus-visible {
+    outline: 2px solid var(--accent-ink) !important;
+    outline-offset: 3px !important;
+}
+
+/* ---------- Skip link ---------- */
+.skip-link {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    z-index: 200;
+    transform: translate(-50%, -130%);
+    padding: 0.85rem 1.75rem;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: transform 0.2s ease-out;
+}
+
+.skip-link:focus-visible {
+    transform: translate(-50%, 0);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c5a880;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a3855e;
+}
+
+::selection {
+    background-color: #c5a880;
+    color: #121212;
+}
+
+/* ---------- Scroll reveal ----------
+   Only applied once the "js" class is present so content stays
+   visible when JavaScript is unavailable. */
+.reveal-on-scroll {
+    transition:
+        opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.js .reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    will-change: transform, opacity;
+}
+
+.js .reveal-on-scroll.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------- Link underline micro-interaction ---------- */
+.hover-underline-link {
+    position: relative;
+}
+
+.hover-underline-link::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 1px;
+    bottom: -2px;
+    left: 0;
+    background-color: currentColor;
+    transform-origin: bottom right;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-underline-link:hover::after,
+.hover-underline-link:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* ---------- Stretched link ----------
+   Makes a whole card clickable through one real anchor while
+   keeping the markup keyboard accessible. */
+.stretched-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

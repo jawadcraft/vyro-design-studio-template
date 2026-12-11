@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Signal Lost | VYRO Studio</title>
+    <meta name="description" content="The requested VYRO route does not exist. Return to the studio index or continue to the journal." />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#faf9f6" />
+
+    <!-- Progressive enhancement flag + persisted theme (runs before paint) -->
+    <script>
+        document.documentElement.classList.add("js");
+        try {
+            const savedTheme = localStorage.getItem("vyro-theme");
+            if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("theme-dark");
+            }
+        } catch (err) {
+            /* Storage unavailable: fall back to the light theme. */
+        }
+    </script>
+
+    <!-- Self-hosted open-source fonts (SIL Open Font License) -->
+    <link rel="preload" href="./assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+
+    <!-- Inline favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN (deferred) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- Tailwind Config & Theme Customization -->
+    <script src="./scripts/config.js"></script>
+
+    <!-- Theme Variables -->
+    <link rel="stylesheet" href="./styles/design-system.css" />
+
+    <!-- Custom Transitions and Crisp CSS -->
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body class="bg-agency-bg text-agency-dark font-sans overflow-x-hidden antialiased selection:bg-agency-accent">
+    <!-- KEYBOARD SKIP LINK -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header id="main-header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-500 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between">
+            <a href="index.html"
+                class="flex items-center gap-2 group focus:outline-none focus:ring-2 focus:ring-agency-accent p-1"
+                aria-label="Vyro Home">
+                <span
+                    class="font-serif text-2xl font-bold tracking-tight text-agency-dark group-hover:text-agency-accent transition-colors">VYRO</span>
+                <span class="w-2 h-2 rounded-full bg-agency-accent animate-pulse"></span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
+                <a href="studio.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Studio</a>
+                <a href="services.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Services</a>
+                <a href="work.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Work</a>
+                <a href="blog-archive.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Journal</a>
+                <a href="contact.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Contact</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center gap-6">
+                <button id="theme-switcher"
+                    class="p-2 border border-agency-border hover:border-agency-accent bg-agency-card text-agency-dark focus:outline-none transition-colors"
+                    aria-label="Toggle Theme" aria-pressed="false">
+                    <i data-lucide="moon" class="w-4 h-4"></i>
+                </button>
+                <a href="index.html"
+                    class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
+                    Return to Core
+                </a>
+            </div>
+
+            <button id="menu-btn"
+                class="lg:hidden flex flex-col justify-between w-6 h-5 focus:outline-none focus:ring-2 focus:ring-agency-accent z-50"
+                aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar1"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-opacity duration-300" id="bar2"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar3"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu Panel -->
+        <div id="mobile-menu" inert
+            class="fixed inset-0 bg-agency-bg/98 backdrop-blur-xl z-40 flex flex-col justify-center items-center gap-8 -translate-y-full transition-transform duration-500 ease-in-out lg:hidden"
+            aria-hidden="true">
+            <nav class="flex flex-col items-center gap-6" aria-label="Mobile Navigation">
+                <a href="studio.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Studio</a>
+                <a href="services.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Services</a>
+                <a href="work.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Work</a>
+                <a href="blog-archive.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Journal</a>
+                <a href="contact.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4 mt-4">
+                <button id="mobile-theme-switcher"
+                    class="p-3 border border-agency-border bg-agency-card text-agency-dark rounded-none">
+                    <span class="text-xs font-mono uppercase tracking-widest">Toggle Design Theme</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- 404 ERROR STATE -->
+        <section class="relative min-h-screen flex items-center pt-32 pb-20 px-6 md:px-12 bg-agency-bg overflow-hidden"
+            aria-labelledby="error-title">
+            <div
+                class="absolute top-20 right-[-10%] w-[500px] h-[500px] rounded-full bg-agency-accentLight blur-3xl animate-float pointer-events-none">
+            </div>
+            <div
+                class="absolute inset-0 bg-[radial-gradient(var(--border-color)_1px,transparent_1px)] [background-size:32px_32px] opacity-70 pointer-events-none">
+            </div>
+
+            <div class="max-w-7xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7">
+                    <span class="font-mono text-xs uppercase tracking-[0.25em] text-agency-accent block mb-6">Error
+                        Code 404</span>
+                    <h1 id="error-title"
+                        class="font-serif text-6xl md:text-8xl lg:text-9xl font-bold text-agency-dark leading-[0.95] tracking-tight mb-8">
+                        Signal <span class="text-agency-slate italic font-normal">lost.</span>
+                    </h1>
+                    <p class="text-base md:text-lg text-agency-slate max-w-xl mb-10 leading-relaxed font-light">
+                        The route you requested is not part of this structure. It may have been
+                        archived, renamed, or never existed at all.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="index.html"
+                            class="px-8 py-4 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none group flex items-center gap-3">
+                            Return to Core
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="blog-archive.html"
+                            class="px-8 py-4 border border-agency-border bg-agency-card hover:bg-agency-bg text-agency-dark hover:border-agency-dark/50 font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none">
+                            Read the Journal
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="bg-[#121212] border border-neutral-800 p-5 font-mono text-xs shadow-2xl relative">
+                        <div class="flex justify-between items-center pb-3 border-b border-neutral-800 mb-4">
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-green-500"></span>
+                            </div>
+                            <span class="text-[9px] uppercase tracking-wider text-neutral-500">router_trace.sh</span>
+                        </div>
+                        <div class="space-y-2 text-neutral-400">
+                            <div class="text-neutral-500"># Resolving requested node...</div>
+                            <div class="text-red-400">&gt; GET /unknown-route HTTP/1.1</div>
+                            <div>&gt; routing table lookup ........ <span class="text-red-400">FAILED</span></div>
+                            <div>&gt; nearest landmark ........... <span class="text-agency-accent">/ (index)</span></div>
+                            <div class="text-emerald-500">&gt; fallback strategy mounted [OK]</div>
+                            <div class="text-agency-accent pt-2">VYRO_STUDIO_SHELL $ <span class="animate-pulse">_</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- COMPACT FOOTER -->
+    <footer class="bg-[#121212] text-white py-10 px-6 md:px-12 border-t border-neutral-800"
+        aria-label="Footer Navigation">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center gap-6 text-xs text-neutral-500 font-mono">
+            <div>
+                &copy; <span id="year-target">2026</span> <a href="index.html" class="text-white hover:text-agency-accent transition-colors">Vyro</a> Creative Architecture by <a href="https://www.jawadiftikhar.com" target="_blank" rel="noopener" class="text-white hover:text-agency-accent transition-colors">Jawad Iftikhar</a>
+            </div>
+            <nav aria-label="Footer shortcuts" class="flex flex-wrap gap-6 uppercase tracking-widest">
+                <a href="studio.html" class="hover:text-white transition-colors">Studio</a>
+                <a href="services.html" class="hover:text-white transition-colors">Services</a>
+                <a href="work.html" class="hover:text-white transition-colors">Work</a>
+                <a href="blog-archive.html" class="hover:text-white transition-colors">Journal</a>
+                <a href="careers.html" class="hover:text-white transition-colors">Careers</a>
+                <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Core & Foundation -->
+    <script src="./scripts/core.js"></script>
+    <!-- Modules & Interactions -->
+    <script src="./scripts/modules.js"></script>
+</body>
+
+</html>

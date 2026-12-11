@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Alliance — VYRO Studio</title>
+    <meta name="description"
+        content="Terms governing VYRO Studio engagements: proposals, fees, intellectual property, confidentiality, liability and governing law." />
+    <meta name="theme-color" content="#faf9f6" />
+    <meta name="author" content="VYRO Studio" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VYRO Studio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Terms of Alliance — VYRO Studio" />
+    <meta property="og:description" content="The terms that govern VYRO Studio engagements." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Terms of Alliance — VYRO Studio" />
+    <meta name="twitter:description" content="The terms that govern VYRO Studio engagements." />
+
+    <!-- Progressive enhancement flag + persisted theme (runs before paint) -->
+    <script>
+        document.documentElement.classList.add("js");
+        try {
+            const savedTheme = localStorage.getItem("vyro-theme");
+            if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("theme-dark");
+            }
+        } catch (err) {
+            /* Storage unavailable: fall back to the light theme. */
+        }
+    </script>
+
+    <!-- Self-hosted open-source fonts (SIL Open Font License) -->
+    <link rel="preload" href="./assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+
+    <!-- Inline favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN (deferred) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- Tailwind Config & Theme Customization mapped to CSS variables -->
+    <script src="./scripts/config.js"></script>
+
+    <!-- Theme Variables -->
+    <link rel="stylesheet" href="./styles/design-system.css" />
+
+    <!-- Custom Transitions and Crisp CSS -->
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body class="bg-agency-bg text-agency-dark font-sans overflow-x-hidden antialiased selection:bg-agency-accent">
+    <!-- KEYBOARD SKIP LINK -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header id="main-header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-500 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="index.html"
+                class="flex items-center gap-2 group focus:outline-none focus:ring-2 focus:ring-agency-accent p-1"
+                aria-label="Vyro Home">
+                <span
+                    class="font-serif text-2xl font-bold tracking-tight text-agency-dark group-hover:text-agency-accent transition-colors">VYRO</span>
+                <span class="w-2 h-2 rounded-full bg-agency-accent animate-pulse"></span>
+            </a>
+
+            <!-- Desktop Nav Items -->
+            <nav class="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
+                <a href="studio.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Studio</a>
+                <a href="services.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Services</a>
+                <a href="work.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Work</a>
+                <a href="blog-archive.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Journal</a>
+                <a href="contact.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Contact</a>
+            </nav>
+
+            <!-- Actions Controls -->
+            <div class="hidden lg:flex items-center gap-6">
+                <button id="theme-switcher"
+                    class="p-2 border border-agency-border hover:border-agency-accent bg-agency-card text-agency-dark focus:outline-none transition-colors"
+                    aria-label="Toggle Theme" aria-pressed="false">
+                    <i data-lucide="moon" class="w-4 h-4"></i>
+                </button>
+
+                <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+                    class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
+                    Download Theme
+                </a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <button id="menu-btn"
+                class="lg:hidden flex flex-col justify-between w-6 h-5 focus:outline-none focus:ring-2 focus:ring-agency-accent z-50"
+                aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar1"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-opacity duration-300" id="bar2"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar3"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu Panel -->
+        <div id="mobile-menu" inert
+            class="fixed inset-0 bg-agency-bg/98 backdrop-blur-xl z-40 flex flex-col justify-center items-center gap-8 -translate-y-full transition-transform duration-500 ease-in-out lg:hidden"
+            aria-hidden="true">
+            <nav class="flex flex-col items-center gap-6" aria-label="Mobile Navigation">
+                <a href="studio.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Studio</a>
+                <a href="services.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Services</a>
+                <a href="work.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Work</a>
+                <a href="blog-archive.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Journal</a>
+                <a href="contact.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4 mt-4">
+                <button id="mobile-theme-switcher"
+                    class="p-3 border border-agency-border bg-agency-card text-agency-dark rounded-none">
+                    <span class="text-xs font-mono uppercase tracking-widest">Toggle Design Theme</span>
+                </button>
+            </div>
+            <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+                class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
+                Download Theme
+            </a>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- GOVERNANCE HERO -->
+        <section class="relative pt-32 pb-16 px-6 md:px-12 bg-agency-bg border-b border-agency-border overflow-hidden"
+            aria-labelledby="terms-title">
+            <div
+                class="absolute inset-0 bg-[radial-gradient(var(--border-color)_1px,transparent_1px)] [background-size:32px_32px] opacity-70 pointer-events-none">
+            </div>
+            <div class="max-w-4xl mx-auto relative z-10">
+                <nav aria-label="Breadcrumb"
+                    class="flex items-center gap-2 mb-8 font-mono text-[10px] tracking-widest uppercase text-agency-slate">
+                    <a href="index.html" class="hover:text-agency-accent transition-colors">Vyro Core</a>
+                    <span aria-hidden="true">/</span>
+                    <span class="text-agency-dark font-semibold" aria-current="page">Terms</span>
+                </nav>
+                <span
+                    class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-4 font-mono">Governance
+                    Document</span>
+                <h1 id="terms-title"
+                    class="font-serif text-5xl md:text-7xl font-bold text-agency-dark leading-[1.05] tracking-tight mb-6">
+                    Terms of Alliance
+                </h1>
+                <p class="text-agency-slate font-light font-mono text-xs uppercase tracking-widest">
+                    Last revised: December 2026 &middot; Applies to all engagements
+                </p>
+            </div>
+        </section>
+
+        <!-- TERMS BODY -->
+        <section class="py-20 md:py-28 px-6 md:px-12 bg-agency-bg">
+            <div class="max-w-3xl mx-auto space-y-12">
+
+                <p class="text-lg text-agency-slate font-light leading-relaxed">
+                    These terms describe the default rules of engagement between VYRO Studio
+                    (&ldquo;VYRO&rdquo;, &ldquo;we&rdquo;) and a client. A signed proposal or statement
+                    of work always takes precedence over this page.
+                </p>
+
+                <section aria-labelledby="terms-services">
+                    <h2 id="terms-services" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        01 &mdash; Services &amp; Proposals
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Work begins only after a written proposal is accepted. Proposals define
+                        scope, deliverables, timeline and fee. Anything not listed in the
+                        proposal is a change request, estimated and approved separately before
+                        it is built.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-fees">
+                    <h2 id="terms-fees" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        02 &mdash; Fees &amp; Payment
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed mb-3">
+                        Fees are quoted in the proposal currency. Unless agreed otherwise,
+                        engagements are invoiced 50% on signature and 50% on delivery, with
+                        retainer work billed monthly in advance.
+                    </p>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Invoices are due within 14 days. Late balances may pause delivery and
+                        accrue interest at the rate stated in the proposal.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-ip">
+                    <h2 id="terms-ip" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        03 &mdash; Intellectual Property
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed mb-3">
+                        On full payment, the client owns the final deliverables: design files,
+                        source code and documentation produced for the engagement.
+                    </p>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        VYRO retains ownership of its pre-existing tools, internal libraries and
+                        know-how, and may reference the work in its portfolio unless the
+                        proposal states otherwise.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-client">
+                    <h2 id="terms-client" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        04 &mdash; Client Responsibilities
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Timelines assume timely access to content, stakeholders and feedback.
+                        The client confirms it holds the rights to all materials it supplies.
+                        Delays caused by missing inputs shift the timeline accordingly.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-confidentiality">
+                    <h2 id="terms-confidentiality" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        05 &mdash; Confidentiality
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Both parties treat non-public information shared during an engagement
+                        as confidential and use it only for the purpose of the engagement.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-liability">
+                    <h2 id="terms-liability" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        06 &mdash; Warranty &amp; Liability
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        VYRO warrants that deliverables are produced with professional care
+                        and match the accepted proposal. Except where law forbids limitation,
+                        total liability is capped at the fees paid for the engagement, and
+                        neither party is liable for indirect or consequential damages.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-termination">
+                    <h2 id="terms-termination" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        07 &mdash; Termination
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Either party may terminate with 14 days written notice. Work completed
+                        up to that point is invoiced pro rata, and deliverables are handed over
+                        on payment.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-law">
+                    <h2 id="terms-law" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        08 &mdash; Governing Law
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        These terms are governed by the laws of France. Disputes are submitted
+                        to the courts of Paris after a good-faith attempt at amicable
+                        resolution.
+                    </p>
+                </section>
+
+                <section aria-labelledby="terms-contact">
+                    <h2 id="terms-contact" class="font-serif text-2xl md:text-3xl font-bold text-agency-dark mb-4">
+                        09 &mdash; Contact
+                    </h2>
+                    <p class="text-agency-slate font-light leading-relaxed">
+                        Questions about these terms:
+                        <a href="mailto:partnerships@vyro-studio.com"
+                            class="text-agency-dark underline underline-offset-4 hover:text-agency-accent transition-colors">partnerships@vyro-studio.com</a>
+                        &middot; +33 1 45 66 77 88.
+                    </p>
+                </section>
+
+                <div class="border-t border-agency-border pt-8 flex flex-wrap gap-4 font-mono text-xs uppercase tracking-widest">
+                    <a href="privacy.html" class="hover-underline-link text-agency-dark">Privacy Systems</a>
+                    <span class="text-agency-slate" aria-hidden="true">/</span>
+                    <a href="accessibility.html" class="hover-underline-link text-agency-dark">Access Guidelines</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#121212] text-white pt-24 pb-12 px-6 md:px-12 border-t border-neutral-800"
+        aria-label="Footer Navigation">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-20 border-b border-neutral-800">
+                <!-- Branding column -->
+                <div class="lg:col-span-2">
+                    <a href="index.html" aria-label="VYRO home"
+                        class="font-serif text-3xl font-bold tracking-tight text-white mb-6 block">VYRO</a>
+                    <p class="text-sm text-neutral-400 font-light max-w-xs leading-relaxed mb-8">
+                        Orchestrating premium digital interfaces and robust visual corporate
+                        identities with comprehensive system validation parameters.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" aria-label="LinkedIn Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect width="4" height="12" x="2" y="9"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="X Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="currentColor" class="w-4 h-4" aria-hidden="true">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2 Links -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Directory</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="studio.html" class="hover:text-white transition-colors">The Studio</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Our Capabilities</a></li>
+                        <li><a href="work.html" class="hover:text-white transition-colors">Portfolio Archives</a></li>
+                        <li><a href="blog-archive.html" class="hover:text-white transition-colors">Journal Insights</a>
+                        </li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact Studio</a></li>
+                        <li><a href="careers.html" class="hover:text-white transition-colors">Studio Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 Links -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Estimations</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="index.html#calculator" class="hover:text-white transition-colors">Cost Estimator
+                                Tool</a></li>
+                        <li><a href="index.html#blueprints-catalog" class="hover:text-white transition-colors">System
+                                Schemas</a></li>
+                        <li><a href="index.html#faq" class="hover:text-white transition-colors">Frequent FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 Info -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Governance</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="terms.html" class="hover:text-white transition-colors">Terms of Alliance</a></li>
+                        <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Systems</a></li>
+                        <li><a href="accessibility.html" class="hover:text-white transition-colors">Access Guidelines</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Lower Footer Bar -->
+            <div
+                class="pt-8 flex flex-col md:flex-row md:justify-between md:items-center gap-6 text-xs text-neutral-500 font-mono">
+                <div>
+                    &copy; <span id="year-target">2026</span> <a
+                        href="https://www.jawadiftikhar.com/projects/vyro-theme" target="_blank" rel="noopener"
+                        style="color: white">Vyro</a> Creative Architecture by <a href="https://www.jawadiftikhar.com"
+                        target="_blank" rel="noopener" style="color: white">Jawad Iftikhar</a> All system structures
+                    reserved globally.
+                </div>
+                <div class="flex gap-4">
+                    <span>Performance Rating Score: 9.9/10</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK-TO-TOP UTILITY BUTTON -->
+    <button id="back-to-top-btn"
+        class="fixed bottom-8 right-8 w-12 h-12 border border-agency-border bg-agency-card text-agency-dark shadow-xl opacity-0 translate-y-6 pointer-events-none transition-all duration-300 flex items-center justify-center focus:outline-none z-40"
+        aria-label="Return to Navigation Top">
+        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Core & Foundation -->
+    <script src="./scripts/core.js"></script>
+    <!-- Modules & Interactions -->
+    <script src="./scripts/modules.js"></script>
+</body>
+
+</html>

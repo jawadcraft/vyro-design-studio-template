@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About VYRO Studio — Philosophy, Architects & Global Studios</title>
+    <meta name="description"
+        content="VYRO is a global digital engineering studio. Meet the architects behind our spatial interfaces, design systems and headless performance practices." />
+    <meta name="theme-color" content="#faf9f6" />
+    <meta name="author" content="VYRO Studio" />
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VYRO Studio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="About VYRO Studio — Philosophy, Architects & Global Studios" />
+    <meta property="og:description"
+        content="A global digital engineering studio orchestrating premium interfaces, spatial experiences and design systems." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="About VYRO Studio" />
+    <meta name="twitter:description"
+        content="A global digital engineering studio orchestrating premium interfaces, spatial experiences and design systems." />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": "About VYRO Studio",
+            "description": "Philosophy, architects and global studios behind VYRO's digital engineering practice.",
+            "inLanguage": "en",
+            "mainEntity": {
+                "@type": "Organization",
+                "name": "VYRO Studio",
+                "description": "Global digital engineering and brand architecture studio.",
+                "email": "partnerships@vyro-studio.com",
+                "telephone": "+33 1 45 66 77 88"
+            }
+        }
+    </script>
+
+    <!-- Progressive enhancement flag + persisted theme (runs before paint) -->
+    <script>
+        document.documentElement.classList.add("js");
+        try {
+            const savedTheme = localStorage.getItem("vyro-theme");
+            if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("theme-dark");
+            }
+        } catch (err) {
+            /* Storage unavailable: fall back to the light theme. */
+        }
+    </script>
+
+    <!-- Self-hosted open-source fonts (SIL Open Font License) -->
+    <link rel="preload" href="./assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+
+    <!-- Inline favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN (deferred) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- Tailwind Config & Theme Customization mapped to CSS variables -->
+    <script src="./scripts/config.js"></script>
+
+    <!-- Theme Variables -->
+    <link rel="stylesheet" href="./styles/design-system.css" />
+
+    <!-- Custom Transitions and Crisp CSS -->
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body class="bg-agency-bg text-agency-dark font-sans overflow-x-hidden antialiased selection:bg-agency-accent">
+    <!-- KEYBOARD SKIP LINK -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- PRELOADER SCREEN -->
+    <div id="preloader" aria-hidden="true"
+        class="fixed inset-0 z-[100] bg-[#121212] flex flex-col justify-between p-8 md:p-16 transition-all duration-[1000ms] ease-[cubic-bezier(0.85,0,0.15,1)]">
+        <div class="flex justify-between items-center text-white/50 text-xs tracking-widest font-mono">
+            <span>VYRO STUDIO</span>
+            <span>BUILD_SYS_V2.06</span>
+        </div>
+        <div class="my-auto space-y-6 max-w-xl">
+            <div class="font-serif text-5xl md:text-7xl italic text-agency-accent font-light overflow-hidden">
+                <span id="preload-text"
+                    class="block translate-y-full transition-transform duration-[800ms] ease-out">Doctrine.</span>
+            </div>
+            <div class="h-[1px] bg-white/10 w-full relative overflow-hidden">
+                <div id="preload-progress"
+                    class="absolute top-0 left-0 h-full bg-agency-accent transition-all duration-[1800ms] ease-out w-0">
+                </div>
+            </div>
+            <div class="flex justify-between text-[10px] font-mono tracking-widest text-white/60">
+                <span>INITIALIZING STUDIO GRAPHICS</span>
+                <span id="preload-num">00%</span>
+            </div>
+        </div>
+        <div class="text-white/40 text-[9px] uppercase tracking-[0.2em] flex justify-between">
+            <span>&copy; 2026 VYRO STUDIO</span>
+            <span>VERIFIED FRAMEWORKS ONLY</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="main-header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-500 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="index.html"
+                class="flex items-center gap-2 group focus:outline-none focus:ring-2 focus:ring-agency-accent p-1"
+                aria-label="Vyro Home">
+                <span
+                    class="font-serif text-2xl font-bold tracking-tight text-agency-dark group-hover:text-agency-accent transition-colors">VYRO</span>
+                <span class="w-2 h-2 rounded-full bg-agency-accent animate-pulse"></span>
+            </a>
+
+            <!-- Desktop Nav Items -->
+            <nav class="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
+                <a href="studio.html" aria-current="page"
+                    class="hover-underline-link text-xs font-semibold tracking-wide text-agency-accent transition-colors uppercase">Studio</a>
+                <a href="services.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Services</a>
+                <a href="work.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Work</a>
+                <a href="blog-archive.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Journal</a>
+                <a href="contact.html"
+                    class="hover-underline-link text-xs font-medium tracking-wide text-agency-dark/80 hover:text-agency-dark transition-colors uppercase">Contact</a>
+            </nav>
+
+            <!-- Actions Controls -->
+            <div class="hidden lg:flex items-center gap-6">
+                <button id="theme-switcher"
+                    class="p-2 border border-agency-border hover:border-agency-accent bg-agency-card text-agency-dark focus:outline-none transition-colors"
+                    aria-label="Toggle Theme" aria-pressed="false">
+                    <i data-lucide="moon" class="w-4 h-4"></i>
+                </button>
+
+                <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+                    class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
+                    Download Theme
+                </a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <button id="menu-btn"
+                class="lg:hidden flex flex-col justify-between w-6 h-5 focus:outline-none focus:ring-2 focus:ring-agency-accent z-50"
+                aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar1"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-opacity duration-300" id="bar2"></span>
+                <span class="w-full h-0.5 bg-agency-dark transition-transform duration-300" id="bar3"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu Panel -->
+        <div id="mobile-menu" inert
+            class="fixed inset-0 bg-agency-bg/98 backdrop-blur-xl z-40 flex flex-col justify-center items-center gap-8 -translate-y-full transition-transform duration-500 ease-in-out lg:hidden"
+            aria-hidden="true">
+            <nav class="flex flex-col items-center gap-6" aria-label="Mobile Navigation">
+                <a href="studio.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-accent transition-colors">Studio</a>
+                <a href="services.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Services</a>
+                <a href="work.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Work</a>
+                <a href="blog-archive.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Journal</a>
+                <a href="contact.html"
+                    class="mobile-nav-link text-2xl font-serif text-agency-dark hover:text-agency-accent transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4 mt-4">
+                <button id="mobile-theme-switcher"
+                    class="p-3 border border-agency-border bg-agency-card text-agency-dark rounded-none">
+                    <span class="text-xs font-mono uppercase tracking-widest">Toggle Design Theme</span>
+                </button>
+            </div>
+            <a target="_blank" rel="noopener" href="https://www.jawadiftikhar.com/projects/vyro-theme"
+                class="px-5 py-2.5 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-agency-dark">
+                Download Theme
+            </a>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- STUDIO HERO -->
+        <section class="relative pt-32 pb-20 px-6 md:px-12 bg-agency-bg border-b border-agency-border overflow-hidden"
+            aria-labelledby="studio-hero-title">
+            <div
+                class="absolute top-20 right-[-10%] w-[500px] h-[500px] rounded-full bg-agency-accentLight blur-3xl animate-float pointer-events-none">
+            </div>
+            <div
+                class="absolute inset-0 bg-[radial-gradient(var(--border-color)_1px,transparent_1px)] [background-size:32px_32px] opacity-70 pointer-events-none">
+            </div>
+
+            <div class="max-w-7xl mx-auto relative z-10">
+                <nav aria-label="Breadcrumb"
+                    class="flex items-center gap-2 mb-8 font-mono text-[10px] tracking-widest uppercase text-agency-slate">
+                    <a href="index.html" class="hover:text-agency-accent transition-colors">Vyro Core</a>
+                    <span aria-hidden="true">/</span>
+                    <span class="text-agency-dark font-semibold" aria-current="page">Studio</span>
+                </nav>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+                    <div class="lg:col-span-8">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 bg-agency-card border border-agency-border w-max mb-6">
+                            <span class="w-1.5 h-1.5 rounded-full bg-agency-accent animate-pulse"></span>
+                            <span
+                                class="text-[10px] tracking-widest uppercase font-semibold text-agency-dark font-mono">The
+                                Studio Doctrine</span>
+                        </div>
+                        <h1 id="studio-hero-title"
+                            class="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-agency-dark leading-[1.05] tracking-tight">
+                            Architects of <br />
+                            <span class="text-agency-slate italic font-normal">digital</span> landmarks.
+                        </h1>
+                    </div>
+                    <div class="lg:col-span-4">
+                        <p class="text-base md:text-lg text-agency-slate font-light leading-relaxed mb-8">
+                            A distributed collective of engineers, strategists and spatial designers
+                            building deliberate digital structures for brands that intend to last.
+                        </p>
+                        <a href="contact.html"
+                            class="inline-flex items-center gap-3 px-8 py-4 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none group">
+                            Initiate Brief
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Studio meta strip -->
+                <dl
+                    class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-8 border-t border-agency-border font-mono text-[10px] uppercase tracking-widest">
+                    <div>
+                        <dt class="text-agency-slate mb-1">Established</dt>
+                        <dd class="text-agency-dark font-bold text-sm">2026</dd>
+                    </div>
+                    <div>
+                        <dt class="text-agency-slate mb-1">Studio Nodes</dt>
+                        <dd class="text-agency-dark font-bold text-sm">Paris · New York · Tokyo · Sydney</dd>
+                    </div>
+                    <div>
+                        <dt class="text-agency-slate mb-1">Disciplines</dt>
+                        <dd class="text-agency-dark font-bold text-sm">04 Core Verticals</dd>
+                    </div>
+                    <div>
+                        <dt class="text-agency-slate mb-1">Operating Model</dt>
+                        <dd class="text-agency-dark font-bold text-sm">Remote-First Collective</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- MANIFESTO -->
+        <section id="philosophy" class="py-24 md:py-32 px-6 md:px-12 bg-agency-bg reveal-on-scroll"
+            aria-labelledby="studio-manifesto-heading">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-6">Our
+                    Philosophy</span>
+                <h2 id="studio-manifesto-heading"
+                    class="font-serif text-3xl md:text-5xl lg:text-6xl text-agency-dark leading-[1.15] font-light mb-12">
+                    We believe utility is empty without elegance, and elegance is
+                    <span class="italic font-normal text-agency-accent">hollow</span>
+                    without architectural precision.
+                </h2>
+                <p class="text-base md:text-lg leading-relaxed text-agency-slate font-light max-w-2xl mx-auto mb-10">
+                    Vyro works with curated framework strategies. Every digital structure
+                    operates in the distinct, native vocabulary of the business it
+                    empowers, engineered onto secure delivery pipelines.
+                </p>
+                <div class="w-16 h-[1px] bg-agency-accent mx-auto"></div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="py-20 md:py-28 px-6 md:px-12 bg-agency-dark text-agency-bg" aria-label="Studio scale and impact">
+            <div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+                <div>
+                    <span class="block font-serif text-4xl md:text-6xl font-bold text-agency-accent mb-2 count-up"
+                        data-target="99">0</span>
+                    <span class="text-xs uppercase tracking-widest text-neutral-400 font-semibold font-mono">Performance
+                        Audits Score</span>
+                </div>
+                <div>
+                    <span class="block font-serif text-4xl md:text-6xl font-bold text-agency-accent mb-2 count-up"
+                        data-target="150">0</span>
+                    <span class="text-xs uppercase tracking-widest text-neutral-400 font-semibold font-mono">Completed
+                        Archives</span>
+                </div>
+                <div>
+                    <span class="block font-serif text-4xl md:text-6xl font-bold text-agency-accent mb-2 count-up"
+                        data-target="18">0</span>
+                    <span class="text-xs uppercase tracking-widest text-neutral-400 font-semibold font-mono">Global
+                        Honors</span>
+                </div>
+                <div>
+                    <span class="block font-serif text-4xl md:text-6xl font-bold text-agency-accent mb-2 count-up"
+                        data-target="98">0</span>
+                    <span class="text-xs uppercase tracking-widest text-neutral-400 font-semibold font-mono">Client
+                        Partnership Renewal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOUNDERS -->
+        <section class="py-24 md:py-32 px-6 md:px-12 bg-agency-bg reveal-on-scroll" aria-labelledby="founders-heading">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div class="max-w-xl">
+                        <span
+                            class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-3">Studio
+                            Principals</span>
+                        <h2 id="founders-heading" class="font-serif text-4xl md:text-5xl font-bold text-agency-dark">
+                            The Architects
+                        </h2>
+                    </div>
+                    <p class="text-agency-slate font-light max-w-sm leading-relaxed">
+                        Three practices, one standard: strategy, visual systems and engineering
+                        held in the same room.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Member 1 -->
+                    <div class="border border-agency-border p-6 bg-agency-card relative group">
+                        <div class="aspect-[4/5] bg-agency-accentLight relative overflow-hidden mb-6">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                style="background-image: url(&quot;./assets/studio-founders-1.webp&quot;);"></div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-agency-dark mb-1">Marcus Thorne</h3>
+                        <p class="text-xs uppercase tracking-wider text-agency-accent font-semibold mb-4 font-mono">
+                            Principal Director</p>
+                        <p class="text-sm text-agency-slate font-light leading-relaxed">
+                            Pioneering strategy and spatial concepts for international interfaces
+                            for over 15 years.
+                        </p>
+                    </div>
+
+                    <!-- Member 2 -->
+                    <div class="border border-agency-border p-6 bg-agency-card relative group">
+                        <div class="aspect-[4/5] bg-agency-accentLight relative overflow-hidden mb-6">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                style="background-image: url(&quot;./assets/studio-founders-2.webp&quot;);"></div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-agency-dark mb-1">Elena Rostova</h3>
+                        <p class="text-xs uppercase tracking-wider text-agency-accent font-semibold mb-4 font-mono">
+                            Director of Design System</p>
+                        <p class="text-sm text-agency-slate font-light leading-relaxed">
+                            Dedicated to visual hierarchy and creating unified aesthetic systems
+                            that optimize user retention.
+                        </p>
+                    </div>
+
+                    <!-- Member 3 -->
+                    <div class="border border-agency-border p-6 bg-agency-card relative group">
+                        <div class="aspect-[4/5] bg-agency-accentLight relative overflow-hidden mb-6">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                style="background-image: url(&quot;./assets/studio-founders-3.webp&quot;);"></div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-agency-dark mb-1">Kaito Takahashi</h3>
+                        <p class="text-xs uppercase tracking-wider text-agency-accent font-semibold mb-4 font-mono">
+                            Lead Systems Engineer</p>
+                        <p class="text-sm text-agency-slate font-light leading-relaxed">
+                            Orchestrating API stacks and headless servers for modern
+                            high-performance layouts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section id="process" class="py-24 md:py-32 px-6 md:px-12 bg-agency-card border-y border-agency-border reveal-on-scroll"
+            aria-labelledby="studio-process-heading">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-xl mb-16">
+                    <span
+                        class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-3 font-mono">Workflow
+                        Execution</span>
+                    <h2 id="studio-process-heading" class="font-serif text-4xl md:text-5xl font-bold text-agency-dark">
+                        The Vyro Path
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                    <div class="relative p-8 border border-agency-border bg-agency-bg flex flex-col justify-between h-72">
+                        <div>
+                            <span class="font-mono text-xs uppercase tracking-widest text-agency-accent">Phase 01</span>
+                            <h3 class="font-serif text-2xl font-semibold text-agency-dark mt-4">Discovery Blueprint</h3>
+                        </div>
+                        <p class="text-sm text-agency-slate font-light">
+                            We deploy comprehensive competitive analysis, structuring core
+                            business parameters and identifying structural opportunities.
+                        </p>
+                    </div>
+
+                    <div class="relative p-8 border border-agency-border bg-agency-bg flex flex-col justify-between h-72">
+                        <div>
+                            <span class="font-mono text-xs uppercase tracking-widest text-agency-accent">Phase 02</span>
+                            <h3 class="font-serif text-2xl font-semibold text-agency-dark mt-4">Visual Prototyping</h3>
+                        </div>
+                        <p class="text-sm text-agency-slate font-light">
+                            Developing aesthetic high-fidelity interactive templates so
+                            clients touch, click, and feel the visual outcome before
+                            deployment.
+                        </p>
+                    </div>
+
+                    <div class="relative p-8 border border-agency-border bg-agency-bg flex flex-col justify-between h-72">
+                        <div>
+                            <span class="font-mono text-xs uppercase tracking-widest text-agency-accent">Phase 03</span>
+                            <h3 class="font-serif text-2xl font-semibold text-agency-dark mt-4">Performance Architecture
+                            </h3>
+                        </div>
+                        <p class="text-sm text-agency-slate font-light">
+                            Engineering dynamic headless codes, ensuring flawless security
+                            protocols, smooth animation rates, and lightning fast loads.
+                        </p>
+                    </div>
+
+                    <div class="relative p-8 border border-agency-border bg-agency-bg flex flex-col justify-between h-72">
+                        <div>
+                            <span class="font-mono text-xs uppercase tracking-widest text-agency-accent">Phase 04</span>
+                            <h3 class="font-serif text-2xl font-semibold text-agency-dark mt-4">Auditing &amp; Release
+                            </h3>
+                        </div>
+                        <p class="text-sm text-agency-slate font-light">
+                            Comprehensive global performance testing across all devices to
+                            guarantee optimized core web performance ratings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GLOBAL STUDIOS / CLOCKS -->
+        <section class="py-24 md:py-32 px-6 md:px-12 bg-agency-bg reveal-on-scroll" aria-label="Our Global Offices">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-xl mb-16">
+                    <span class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-3">Global
+                        Networks</span>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-agency-dark">Worldwide Studios</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Paris -->
+                    <div class="border border-agency-border bg-agency-card p-8 flex flex-col justify-between h-56">
+                        <div>
+                            <span class="text-xs text-agency-accent uppercase font-mono tracking-widest">Europe
+                                Central</span>
+                            <h3 class="font-serif text-2xl font-bold text-agency-dark mt-2">Paris Studio</h3>
+                        </div>
+                        <div class="flex items-end justify-between">
+                            <span class="text-xs uppercase tracking-wider text-agency-slate">Local Time</span>
+                            <span id="clock-paris" class="font-mono text-xl text-agency-dark font-semibold">12:00:00
+                                PM</span>
+                        </div>
+                    </div>
+
+                    <!-- New York -->
+                    <div class="border border-agency-border bg-agency-card p-8 flex flex-col justify-between h-56">
+                        <div>
+                            <span class="text-xs text-agency-accent uppercase font-mono tracking-widest">Eastern
+                                Time</span>
+                            <h3 class="font-serif text-2xl font-bold text-agency-dark mt-2">New York</h3>
+                        </div>
+                        <div class="flex items-end justify-between">
+                            <span class="text-xs uppercase tracking-wider text-agency-slate">Local Time</span>
+                            <span id="clock-ny" class="font-mono text-xl text-agency-dark font-semibold">06:00:00
+                                AM</span>
+                        </div>
+                    </div>
+
+                    <!-- Tokyo -->
+                    <div class="border border-agency-border bg-agency-card p-8 flex flex-col justify-between h-56">
+                        <div>
+                            <span class="text-xs text-agency-accent uppercase font-mono tracking-widest">Japan
+                                Standard</span>
+                            <h3 class="font-serif text-2xl font-bold text-agency-dark mt-2">Tokyo Office</h3>
+                        </div>
+                        <div class="flex items-end justify-between">
+                            <span class="text-xs uppercase tracking-wider text-agency-slate">Local Time</span>
+                            <span id="clock-tokyo" class="font-mono text-xl text-agency-dark font-semibold">08:00:00
+                                PM</span>
+                        </div>
+                    </div>
+
+                    <!-- Sydney -->
+                    <div class="border border-agency-border bg-agency-card p-8 flex flex-col justify-between h-56">
+                        <div>
+                            <span class="text-xs text-agency-accent uppercase font-mono tracking-widest">East
+                                Australia</span>
+                            <h3 class="font-serif text-2xl font-bold text-agency-dark mt-2">Sydney Core</h3>
+                        </div>
+                        <div class="flex items-end justify-between">
+                            <span class="text-xs uppercase tracking-wider text-agency-slate">Local Time</span>
+                            <span id="clock-sydney" class="font-mono text-xl text-agency-dark font-semibold">10:00:00
+                                PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-24 md:py-32 px-6 md:px-12 bg-agency-card border-t border-agency-border"
+            aria-labelledby="studio-cta-heading">
+            <div class="max-w-4xl mx-auto text-center">
+                <span
+                    class="text-xs uppercase font-semibold tracking-[0.25em] text-agency-accent block mb-6 font-mono">Next
+                    Step</span>
+                <h2 id="studio-cta-heading"
+                    class="font-serif text-4xl md:text-6xl font-bold text-agency-dark leading-tight mb-8">
+                    Bring us the structure.
+                    <span class="italic font-normal text-agency-slate">We will bring the precision.</span>
+                </h2>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="contact.html"
+                        class="px-8 py-4 bg-agency-dark text-agency-bg hover:bg-agency-accent hover:text-[#121212] font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none">
+                        Initiate Brief
+                    </a>
+                    <a href="services.html"
+                        class="px-8 py-4 border border-agency-border bg-agency-bg hover:border-agency-dark/50 text-agency-dark font-medium text-xs tracking-widest uppercase transition-all duration-300 rounded-none">
+                        Review Capabilities
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#121212] text-white pt-24 pb-12 px-6 md:px-12 border-t border-neutral-800"
+        aria-label="Footer Navigation">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-20 border-b border-neutral-800">
+                <!-- Branding column -->
+                <div class="lg:col-span-2">
+                    <a href="index.html" aria-label="VYRO home"
+                        class="font-serif text-3xl font-bold tracking-tight text-white mb-6 block">VYRO</a>
+                    <p class="text-sm text-neutral-400 font-light max-w-xs leading-relaxed mb-8">
+                        Orchestrating premium digital interfaces and robust visual corporate
+                        identities with comprehensive system validation parameters.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" aria-label="LinkedIn Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect width="4" height="12" x="2" y="9"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="X Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="currentColor" class="w-4 h-4" aria-hidden="true">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram Profile"
+                            class="w-10 h-10 border border-neutral-800 flex items-center justify-center hover:border-agency-accent text-neutral-400 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2 Links -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Directory</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="studio.html" class="hover:text-white transition-colors">The Studio</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Our Capabilities</a></li>
+                        <li><a href="work.html" class="hover:text-white transition-colors">Portfolio Archives</a></li>
+                        <li><a href="blog-archive.html" class="hover:text-white transition-colors">Journal Insights</a>
+                        </li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact Studio</a></li>
+                        <li><a href="careers.html" class="hover:text-white transition-colors">Studio Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 Links -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Estimations</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="index.html#calculator" class="hover:text-white transition-colors">Cost Estimator
+                                Tool</a></li>
+                        <li><a href="index.html#blueprints-catalog" class="hover:text-white transition-colors">System
+                                Schemas</a></li>
+                        <li><a href="index.html#faq" class="hover:text-white transition-colors">Frequent FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 Info -->
+                <div>
+                    <span
+                        class="block text-xs uppercase tracking-widest text-agency-accent font-semibold mb-6">Governance</span>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="terms.html" class="hover:text-white transition-colors">Terms of Alliance</a></li>
+                        <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Systems</a></li>
+                        <li><a href="accessibility.html" class="hover:text-white transition-colors">Access Guidelines</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Lower Footer Bar -->
+            <div
+                class="pt-8 flex flex-col md:flex-row md:justify-between md:items-center gap-6 text-xs text-neutral-500 font-mono">
+                <div>
+                    &copy; <span id="year-target">2026</span> <a
+                        href="https://www.jawadiftikhar.com/projects/vyro-theme" target="_blank" rel="noopener"
+                        style="color: white">Vyro</a> Creative Architecture by <a href="https://www.jawadiftikhar.com"
+                        target="_blank" rel="noopener" style="color: white">Jawad Iftikhar</a> All system structures
+                    reserved globally.
+                </div>
+                <div class="flex gap-4">
+                    <span>Performance Rating Score: 9.9/10</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK-TO-TOP UTILITY BUTTON -->
+    <button id="back-to-top-btn"
+        class="fixed bottom-8 right-8 w-12 h-12 border border-agency-border bg-agency-card text-agency-dark shadow-xl opacity-0 translate-y-6 pointer-events-none transition-all duration-300 flex items-center justify-center focus:outline-none z-40"
+        aria-label="Return to Navigation Top">
+        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Core & Foundation -->
+    <script src="./scripts/core.js"></script>
+    <!-- Modules & Interactions -->
+    <script src="./scripts/modules.js"></script>
+</body>
+
+</html>
