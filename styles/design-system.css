@@ -50,6 +50,10 @@ html:not(.theme-dark) .bg-\[\#121212\] .text-agency-accent {
 html {
     /* Anchors land below the fixed header */
     scroll-padding-top: 6rem;
+
+    /* Firefox scrollbar, theme-aware */
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent) var(--bg-color);
 }
 
 body {
@@ -92,23 +96,31 @@ main:focus {
     transform: translate(-50%, 0);
 }
 
-/* ---------- Scrollbar ---------- */
+/* ---------- Scrollbar (WebKit / Chromium) ----------
+   Square champagne thumb on the themed surface, matching the
+   sharp editorial corners of the design system. */
 ::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
+    width: 10px;
+    height: 10px;
 }
 
 ::-webkit-scrollbar-track {
     background: var(--bg-color);
+    border-left: 1px solid var(--border-color);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #c5a880;
-    border-radius: 4px;
+    background: var(--accent);
+    border: 2px solid var(--bg-color);
+    border-radius: 0;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #a3855e;
+    background: var(--accent-dark);
+}
+
+::-webkit-scrollbar-corner {
+    background: var(--bg-color);
 }
 
 ::selection {

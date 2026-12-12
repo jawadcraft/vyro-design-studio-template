@@ -16,7 +16,7 @@ Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub P
 
 | Feature | Detail |
 | --- | --- |
-| 12 pages | Landing, Studio, Services, Work, Journal index, Journal article, Careers, Contact, Privacy, Terms, Accessibility, 404 |
+| 13 pages | Landing, Studio, Services, Work, Journal index, Journal article, Careers, Contact, Privacy, Terms, Accessibility, 404 |
 | Design system | Champagne gold accents, Playfair Display + Plus Jakarta Sans, border-led editorial layout |
 | Interactive modules | Blueprint lab, 3D prism, acoustics lab, diagnostics terminal, cost calculator, testimonial exhibit, filters, search, drawers, dialogs |
 | Responsive | Fluid at 360, 390, 768, 1024, 1280, 1440 and 1920px; no horizontal overflow |
@@ -32,6 +32,7 @@ Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub P
 | `index.html` | Landing page: hero, manifesto teaser, selected archives, signature labs, showreel, testimonials, cost calculator, terminal, newsletter, contact CTA |
 | `studio.html` | About the studio: philosophy, stats, founders, process, pillars, typography spec, global studios |
 | `services.html` | Four capability practices, tech stack, telemetry, schemas, client portal, engagement tiers, retainer, FAQ |
+| `pricing.html` | Investment tiers, partnership retainers, comparison matrix and pricing FAQ |
 | `work.html` | Portfolio archive with category filters and a case-study drawer |
 | `blog-archive.html` | Journal index with category filters and text search |
 | `blog.html` | Journal article template |

@@ -1087,7 +1087,7 @@
             const finalPrice = Math.round(basePrice * multiplier);
             const conversionMetric = Math.round(conversionImprovement);
 
-            if (calcResultPrice) calcResultPrice.textContent = `$${finalPrice.toLocaleString()}`;
+            if (calcResultPrice) calcResultPrice.textContent = `Rs ${finalPrice.toLocaleString()}`;
             if (calcResultTime) calcResultTime.textContent = `${totalWeeks}–${totalWeeks + 2} Weeks`;
             if (calcRoiYield) calcRoiYield.textContent = `+${conversionMetric}% Conversion Index`;
         };
@@ -1206,19 +1206,21 @@
         });
     });
 
-    // ---------- MODULE 20: LIVE WORLD CLOCKS ----------
-    ModuleRegistry.register("WorldClocks", () => {
-        const clockParis = document.getElementById("clock-paris");
-        const clockNy = document.getElementById("clock-ny");
-        const clockTokyo = document.getElementById("clock-tokyo");
-        const clockSydney = document.getElementById("clock-sydney");
+    // ---------- MODULE 20: LIVE STUDIO CLOCKS ----------
+    ModuleRegistry.register("StudioClocks", () => {
+        const clocks = [
+            document.getElementById("clock-islamabad"),
+            document.getElementById("clock-lahore"),
+            document.getElementById("clock-karachi"),
+            document.getElementById("clock-peshawar"),
+        ].filter(Boolean);
 
-        if (!clockParis && !clockNy && !clockTokyo && !clockSydney) return;
+        if (clocks.length === 0) return;
 
-        const formatTime = (tz) => {
+        const formatTime = () => {
             try {
-                return new Intl.DateTimeFormat("en-US", {
-                    timeZone: tz,
+                return new Intl.DateTimeFormat("en-PK", {
+                    timeZone: "Asia/Karachi",
                     hour: "2-digit",
                     minute: "2-digit",
                     second: "2-digit",
@@ -1231,10 +1233,8 @@
 
         const updateStudioClocks = () => {
             if (document.hidden) return;
-            if (clockParis) clockParis.textContent = formatTime("Europe/Paris");
-            if (clockNy) clockNy.textContent = formatTime("America/New_York");
-            if (clockTokyo) clockTokyo.textContent = formatTime("Asia/Tokyo");
-            if (clockSydney) clockSydney.textContent = formatTime("Australia/Sydney");
+            const time = formatTime();
+            clocks.forEach((clock) => (clock.textContent = time));
         };
 
         updateStudioClocks();
