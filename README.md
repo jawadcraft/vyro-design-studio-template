@@ -45,7 +45,7 @@ Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub P
 ```
 assets/            WebP imagery, showreel video, SVG favicon
 assets/fonts/      Self-hosted variable fonts (SIL OFL)
-assets/open/       Freely licensed photography
+assets/archive/     Project imagery for the archive entries
 scripts/
   config.js        Tailwind theme mapped to CSS variables
   core.js          Shared data catalogs + module registry
@@ -103,5 +103,5 @@ custom website with premium design and full integrations - hire the developer:
 
 ## License & credits
 
-Code licensed under the [MIT License](LICENSE). Fonts, photography and icon credits are
-documented in [CREDITS.md](CREDITS.md).
+Code licensed under the [MIT License](LICENSE). Fonts, imagery and icon credits are
+documented in [ASSET-LICENSES.md](ASSET-LICENSES.md).

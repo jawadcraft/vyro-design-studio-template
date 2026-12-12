@@ -81,7 +81,7 @@
         {
             title: "Chronos Commerce Portal",
             tag: "Headless Web",
-            image: "./assets/open/work-chronos.jpg",
+            image: "./assets/archive/work-chronos.webp",
             intro: "A composable commerce portal for Chronos International, uniting catalogue, checkout and account surfaces behind one tokenized interface layer with sub-second navigation.",
             stats: { score: "99%", latency: "11ms", conversion: "+120%" },
             blueprintDesc: "Built as a headless storefront with cached product graphs, streamed checkout states and strict Core Web Vitals budgets enforced in CI.",
@@ -89,7 +89,7 @@
         {
             title: "Horizon Editorial System",
             tag: "Branding Identity",
-            image: "./assets/open/work-horizon.jpg",
+            image: "./assets/archive/work-horizon.webp",
             intro: "An editorial identity and modular publishing system for Horizon Digital Group, spanning type hierarchy, grid rules and a component library adopted across six product teams.",
             stats: { score: "98%", latency: "18ms", conversion: "+64%" },
             blueprintDesc: "Token-first architecture with documented type scales, spacing rhythm and dark-mode parity, shipped as a shared design system package.",
@@ -97,7 +97,7 @@
         {
             title: "Nexus Spatial Atlas",
             tag: "Spatial 3D / WebGL",
-            image: "./assets/open/work-nexus.jpg",
+            image: "./assets/archive/work-nexus.webp",
             intro: "An immersive geospatial atlas for Nexus Global, rendering interactive project maps and architectural models directly in the browser without heavy engine payloads.",
             stats: { score: "100%", latency: "16ms", conversion: "+98%" },
             blueprintDesc: "CSS 3D and lightweight WebGL layers with pointer-bound transforms, progressive enhancement and a zero-library fallback for low-power devices.",
