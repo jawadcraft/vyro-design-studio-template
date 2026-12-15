@@ -1,5 +1,8 @@
 # VYRO Studio - Free Open-Source Design Studio Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/vyro-design-studio-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/vyro-design-studio-template).
+
 A free, open-source, multipage website template for creative studios, agencies and freelancers.
 Static HTML5 + Tailwind CSS + vanilla JavaScript: no framework, no build step, no bundler.
 Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub Pages.
@@ -106,3 +109,11 @@ custom website with premium design and full integrations - hire the developer:
 
 Code licensed under the [MIT License](LICENSE). Fonts, imagery and icon credits are
 documented in [ASSET-LICENSES.md](ASSET-LICENSES.md).
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of VYRO Studio and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

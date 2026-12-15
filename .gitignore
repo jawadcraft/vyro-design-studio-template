@@ -9,3 +9,11 @@ desktop.ini
 # Tooling artifacts
 .playwright-mcp/
 *.log
+
+# --- standard ignores ---
+dist/
+out/
+.next/
+.env
+.git__nested_bak/
+*.tsbuildinfo
