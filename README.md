@@ -9,7 +9,7 @@ Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub P
 [![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-121212)](https://vyro.jawadiftikhar.com/)
 
 - **Live demo:** https://vyro.jawadiftikhar.com/
-- **Source code:** https://github.com/jawadiftikhar-dev/vyro-design-studio-template
+- **Source code:** https://github.com/jawadcraft/vyro-design-studio-template
 - **Author:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 ## What is inside
