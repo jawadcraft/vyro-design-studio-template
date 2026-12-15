@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jawadiftikhar-dev.github.io/vyro-design-studio/sitemap.xml
+Sitemap: https://vyro.jawadiftikhar.com/sitemap.xml

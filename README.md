@@ -4,12 +4,12 @@ A free, open-source, multipage website template for creative studios, agencies a
 Static HTML5 + Tailwind CSS + vanilla JavaScript: no framework, no build step, no bundler.
 Responsive from 360px to 1920px, WCAG-minded, SEO-ready and deployed on GitHub Pages.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-jawadiftikhar--dev.github.io-C5A880)](https://jawadiftikhar-dev.github.io/vyro-design-studio/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-jawadiftikhar--dev.github.io-C5A880)](https://vyro.jawadiftikhar.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-121212)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-121212)](https://jawadiftikhar-dev.github.io/vyro-design-studio/)
+[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-121212)](https://vyro.jawadiftikhar.com/)
 
-- **Live demo:** https://jawadiftikhar-dev.github.io/vyro-design-studio/
-- **Source code:** https://github.com/jawadiftikhar-dev/vyro-design-studio
+- **Live demo:** https://vyro.jawadiftikhar.com/
+- **Source code:** https://github.com/jawadiftikhar-dev/vyro-design-studio-template
 - **Author:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 ## What is inside
