@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/vyro-design-studio-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/vyro-design-studio-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/vyro.html](https://docs.jawadiftikhar.com/docs/vyro.html) - setup, customisation, deployment and connecting real data.
 
 A free, open-source, multipage website template for creative studios, agencies and freelancers.
 Static HTML5 + Tailwind CSS + vanilla JavaScript: no framework, no build step, no bundler.
